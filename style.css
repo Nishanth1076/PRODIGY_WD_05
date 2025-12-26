@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #fff;
+  transition: background 0.5s;
+}
+
+
+.weather-container {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.75); 
+  color: #f1f1f1;
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  max-width: 400px;
+  width: 90%;
+  transition: transform 0.3s;
+}
+
+.weather-container:hover {
+  transform: translateY(-5px);
+}
+
+
+h1, h2 {
+  margin: 15px 0;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+}
+
+
+input {
+  padding: 12px;
+  width: 80%;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  font-size: 16px;
+  background-color: rgba(255,255,255,0.1);
+  color: #fff;
+  transition: background 0.3s;
+}
+
+input:focus {
+  background-color: rgba(255,255,255,0.2);
+}
+
+
+button {
+  padding: 12px 25px;
+  margin: 5px;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+  transform: translateY(-2px);
+}
+
+
+#weatherResult {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.forecast-card {
+  display: inline-block;
+  background: rgba(255,255,255,0.1);
+  margin: 5px;
+  padding: 10px;
+  border-radius: 12px;
+  width: 60px;
+  text-align: center;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.forecast-card img {
+  width: 40px;
+  height: 40px;
+}
+
+
+#loader {
+  display: none;
+  margin-top: 10px;
+}
+
+#error {
+  color: #ff6b6b;
+  margin-top: 10px;
+}
+
+
+@media (max-width: 500px) {
+  .weather-container {
+    padding: 20px 15px;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  .forecast-card {
+    width: 50px;
+    font-size: 12px;
+  }
+}
